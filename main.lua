@@ -30,10 +30,10 @@ local SAFE_TOLERANCE = 25         -- Toleransi area Safe Zone (Radius Horizontal
 
 -- 4 Koordinat Safe Zone
 local SAFE_POSITIONS = {
-	Vector3.new(-400, 550, -200),
-	Vector3.new(300, 500, -200),
-	Vector3.new(100, 500, 300),
-	Vector3.new(-500, 500, 300)
+	Vector3.new(-100, 300, -200),
+	Vector3.new(150, -100, -100),
+	Vector3.new(100, -100, 0),
+	Vector3.new(-100, 300, 200)
 }
 
 local activeSafeZone = SAFE_POSITIONS[1]
